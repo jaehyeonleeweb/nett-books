@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" id="top"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nett Books</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script defer src="https://use.typekit.net/dyj5egd.js"></script>
+<script>document.addEventListener("DOMContentLoaded", () => window.Typekit?.load({ async: true }));</script>
+<link rel="stylesheet" href="style.css"></head><body>
+<nav aria-label="Sections"><a href="#top">Nett Books</a><a href="#about">About</a><a href="#book">Book</a><a href="#members">Members</a></nav>
+<main>
+<section id="about" aria-label="About"><p><a href="./">Nett Books</a> is an imprint of the publishing house <a href="https://tentpress.com">Tent</a>. It operates from December 3 to 6, 2026, at <a data-site="hall">Sewoon Hall</a> in Seoul as part of the exhibition <i><a data-site="dnt">D-N-T 2026</a></i>. Over those four days, <a href="./">Nett Books</a> produces its only publication, <i>Nett Books Closure Guidelines</i>. On the final day, it releases the book and closes its doors.</p>
+<p lang="ko"><a href="./">넷 북스(Nett Books)</a>는 출판사 <a href="https://tentpress.com">텐트(Tent)</a>의 임프린트로, 2026년 12월 3일부터 6일까지 <a data-site="dnt">《D-N-T 2026》</a>이 열리는 서울 <a data-site="hall">세운홀</a>에서 영업합니다. 나흘간의 영업일 동안 자사의 유일한 출판물인 「넷 북스 폐업지침」을 제작하고, 마지막 날 이 책을 발행한 뒤 문을 닫습니다.</p></section>
+<section id="book" aria-label="Book"><img src="assets/cover.png" alt="넷 북스 폐업지침 표지" width="729" height="1100"><p>Nett Books Closure Guidelines<br><span lang="ko">넷 북스 폐업 지침</span><br>(2026)</p></section>
+<section id="members" aria-label="Members"><dl>
+<dt>Lee Jaehyeon</dt><dd>Designer, Founder</dd>
+<dt>Lee Unje</dt><dd>Designer</dd>
+<dt>Baek Changin</dt><dd>Designer</dd>
+<dt>Na Junheum</dt><dd>Designer</dd>
+<dt>Park Hyeonji</dt><dd>Photographer</dd>
+</dl></section></main>
+<footer><a href="./">Nett Books</a><div><a data-site="hall">Sewoon Hall</a>, 159 Cheonggyecheon-ro, Jongno-gu, Seoul, Republic of Korea<br><a href="mailto:info@nettbooks.net">info@nettbooks.net</a></div><aside><a href="./"><img class="nett-logo" src="assets/nett-books.png" alt="Nett Books"></a><a href="https://tentpress.com"><img src="assets/tent.png" alt="Tent"></a></aside></footer>
+<script>
+// Insert the official destination URLs when confirmed.
+const destinations = {hall: '', dnt: ''};
+document.querySelectorAll('[data-site]').forEach(link => {
+  const url = destinations[link.dataset.site];
+  if (url) link.href = url;
+});
+</script></body></html>
