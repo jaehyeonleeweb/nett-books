@@ -16,10 +16,11 @@ section {margin-bottom:round(nearest, calc(100vw / 21), .5px);scroll-margin:1rem
 dl {line-height:round(nearest, 132%, .5px)}
 #members {margin-bottom:0}
 footer {margin-top:round(nearest, 25svh, .5px);grid-column:3/-1;display:grid;grid-template-columns:var(--step) 1fr auto;align-items:start;font-size:round(nearest, 70%, .5px);line-height:round(nearest, 125%, .5px);font-variant-caps:normal}
+footer > a {place-self:start}
 aside {display:flex;align-self:end;align-items:center;gap:round(nearest, calc(100vw / 56), .5px);font-size:round(nearest, 144%, .5px);font-variant-caps:small-caps}
 aside img {width:round(nearest, calc(100vw / 31), .5px);display:block}
-body:has(nav a:is(:hover,:focus-visible):not([href="#top"])) :is(section,footer,nav a) {opacity:25%}
-body:has(nav a[href="#about"]:is(:hover,:focus-visible)) #about,body:has(nav a[href="#book"]:is(:hover,:focus-visible)) #book,body:has(nav a[href="#members"]:is(:hover,:focus-visible)) #members,body:has(nav a:is(:hover,:focus-visible)) nav a:is(:hover,:focus-visible) {opacity:1}
+body:has(nav [data-section]:hover:not([data-section="top"])) :is(section,footer,nav [data-section]) {opacity:25%}
+body:has(nav [data-section][data-section="about"]:hover) #about,body:has(nav [data-section][data-section="book"]:hover) #book,body:has(nav [data-section][data-section="members"]:hover) #members,body:has(nav [data-section]:hover) nav [data-section]:hover {opacity:1}
 /* Lift the marks off the email line box’s lower edge. */
 footer aside {padding-bottom:round(nearest, calc(1em / 7), .5px)}
 /* The small-cap letters carry most of the wordmark’s visual weight. */
