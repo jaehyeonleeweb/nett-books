@@ -14,9 +14,8 @@ section {margin-bottom:round(nearest, calc(100vw / 21), .5px);scroll-margin:1rem
 #book,dl {grid-template-columns:calc(var(--step)*2 - var(--gap)) 1fr}
 #book img {width:100%;height:auto;display:block}
 dl {line-height:round(nearest, 132%, .5px)}
-dt:last-of-type,dd:last-of-type {margin-top:1em}
 #members {margin-bottom:0}
-footer {margin-top:round(nearest, 50svh, .5px);grid-column:3/-1;display:grid;grid-template-columns:var(--step) 1fr auto;align-items:start;font-size:round(nearest, 70%, .5px);line-height:round(nearest, 125%, .5px);font-variant-caps:normal}
+footer {margin-top:round(nearest, 25svh, .5px);grid-column:3/-1;display:grid;grid-template-columns:var(--step) 1fr auto;align-items:start;font-size:round(nearest, 70%, .5px);line-height:round(nearest, 125%, .5px);font-variant-caps:normal}
 aside {display:flex;align-self:end;align-items:center;gap:round(nearest, calc(100vw / 56), .5px);font-size:round(nearest, 144%, .5px);font-variant-caps:small-caps}
 aside img {width:round(nearest, calc(100vw / 31), .5px);display:block}
 body:has(nav a:is(:hover,:focus-visible):not([href="#top"])) :is(section,footer,nav a) {opacity:25%}
